@@ -1,0 +1,8 @@
+==Welcome to the R Ladies Home Page!==
+
+We will be adding more content as we get started with our group.
+
+Here are some initial pages:
+* [[Getting Started with R]]
+* [[Graphics]]
+* [[Packages]]
