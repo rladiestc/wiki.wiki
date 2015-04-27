@@ -5,3 +5,7 @@
 - [Code School's "Try R" tutorial](http://tryr.codeschool.com/)
 - [Learn R in R with Swirl](http://swirlstats.com/)
 - [Video series from Google](http://www.youtube.com/playlist?list=PLOU2XLYxmsIK9qQfztXeybpHvru-TrqAP)
+
+
+***
+_Note: We do NOT recommend Coursera's R Programming Course as your first R Course. Unless you like cursing the skies. I guess it's okay then._
