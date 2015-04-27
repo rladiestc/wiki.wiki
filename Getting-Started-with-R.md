@@ -8,4 +8,4 @@
 
 
 ***
-_Note: We do NOT recommend Coursera's R Programming Course as your first R Course. Unless you like cursing the skies. I guess it's okay then._
+_Note: We do NOT recommend Coursera's R Programming course as your first R course. Unless you like cursing the skies. I guess it's okay then._
