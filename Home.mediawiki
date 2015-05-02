@@ -7,3 +7,7 @@ Here are some initial pages:
 * [[Getting Started with R]]
 * [[Graphics]]
 * [[Packages]]
+* [[Statistics]]
+* [[Machine Learning]]
+* [[Data Sets]]
+* [[R Programming]]
