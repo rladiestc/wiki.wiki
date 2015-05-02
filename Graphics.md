@@ -3,6 +3,7 @@
 R is able to show graphs and data visually. There is a base plotting package, as well as other packages you can install.
 
 _What's the difference?_
+
 Most just preference and how much you want to control and think about code. Lattice is less programming while the base plot and ggplot2 is more programming. [Coursera](https://www.coursera.org/course/exdata) has a good explanation and course for you to dive into graphing.
 
 ### Base package
