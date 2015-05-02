@@ -1,4 +1,0 @@
-==Some Graphics Tutorials==
-
-===ggplot2===
-[http://docs.ggplot2.org/current/index.html]
