@@ -9,7 +9,7 @@ Here are some initial pages:
 * [[Packages]]
 * [[Statistics]]
 * [[Machine Learning]]
-* [[Cleaning Data]
+* [[Cleaning Data]]
 * [Data Mining]]
 * [[Data Sets]]
 * [[R Programming]]
