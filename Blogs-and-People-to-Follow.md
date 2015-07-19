@@ -25,8 +25,8 @@
 ***
 
 ## People to Follow
+For the full list check out [R Ladies TC](https://twitter.com/RLadiesTC)
 * [Hadley Wickham](https://twitter.com/hadleywickham) The patron saint of all things R.
-* [R Ladies TC](https://twitter.com/RLadiesTC) obviously :)
 * [R Ladies SF](https://twitter.com/RladiesSF) the first chapter of R Ladies with co-founder [Gabriela de Queiroz](https://twitter.com/gdequeiroz)
 * [RCatLadies](https://twitter.com/RCatLadies) because the organizer of RLadiesTC is a crazy cat lady.
 * [Hilary Parker](https://twitter.com/hspter) Our patron saint of #rcatladies
