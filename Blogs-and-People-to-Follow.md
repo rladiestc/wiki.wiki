@@ -1,5 +1,3 @@
-# Blogs and People and Follow
-
 ## Blogs
 
 ### R Specific
@@ -7,11 +5,17 @@
 * [Revolutions](http://blog.revolutionanalytics.com/) is a blog run by one of our sponsors, Revolution Analytics, that focuses on R and analytics. It's pretty good.
 
 ### Specific Data Blogs
-* [FiveThirtyEight](http://fivethirtyeight.com/) is Nate Silver (of The Signal and the Noise book and election fame)'s blog. They really love sports and also other analyses.
+* [FiveThirtyEight](http://fivethirtyeight.com/) is Nate Silver's (of The Signal and the Noise book and election fame) blog. They really love sports and also other analyses.
+* [Simply Statistics](http://simplystatistics.org/) is a blog run by Jeff Leek, Roger Peng, and Rafa Irizarry (the former two who run the Coursera's Data Science course).
+
+### Data Science
+* [Data Science 101](http://101.datascience.community/)
 
 ### Aggregators
 * [DataTau](http://www.datatau.com/) is the Hacker News for data science.
 * [KDNuggets](http://www.kdnuggets.com/) is an analytics/data science aggregate blog. They drive a lot of traffic from other places. It's a bit janky but it's a great place to find random posts and learning resources.
 
 ### Viz
-* 
+* [Flowing Data](http://flowingdata.com/) is Nathan Yau's blog about data viz, stats, and analytics. He uses R for a lot of his graphs and has a paid tutorial section. Check out his books--they are pretty good as well.
+* [Tableau's Data Viz of the Day](https://public.tableau.com/s/gallery?qt-overview_gallery=1) focuses on using Tableau's data viz platform for different dashboards and such.
+* [Junk Charts](http://junkcharts.typepad.com/) critiques different charts and provides commentary on what's going on the space.
