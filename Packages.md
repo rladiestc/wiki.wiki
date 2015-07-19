@@ -14,3 +14,4 @@ At some point, you will probably want to make your own package. There are a bunc
 - [RStudio's cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/06/devtools-cheatsheet.pdf)
 
 ## Common Packages
+Everything found on RStudio's [blog post](https://support.rstudio.com/hc/en-us/articles/201057987-Quick-list-of-useful-R-packages) is pretty good.
