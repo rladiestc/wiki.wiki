@@ -11,3 +11,4 @@ Here are some initial pages:
 * [[Machine Learning]]
 * [[Data Sets]]
 * [[R Programming]]
+* [[Blogs and People to Follow]]
