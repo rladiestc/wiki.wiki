@@ -17,5 +17,10 @@
 
 ### Viz
 * [Flowing Data](http://flowingdata.com/) is Nathan Yau's blog about data viz, stats, and analytics. He uses R for a lot of his graphs and has a paid tutorial section. Check out his books--they are pretty good as well.
+* [Visualizing Data](http://www.visualisingdata.com/)
 * [Tableau's Data Viz of the Day](https://public.tableau.com/s/gallery?qt-overview_gallery=1) focuses on using Tableau's data viz platform for different dashboards and such.
 * [Junk Charts](http://junkcharts.typepad.com/) critiques different charts and provides commentary on what's going on the space.
+
+***
+
+## People to Follow
