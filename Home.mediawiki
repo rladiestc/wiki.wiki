@@ -9,6 +9,8 @@ Here are some initial pages:
 * [[Packages]]
 * [[Statistics]]
 * [[Machine Learning]]
+* [[Cleaning Data]
+* [Data Mining]]
 * [[Data Sets]]
 * [[R Programming]]
 * [[Blogs and People to Follow]]
