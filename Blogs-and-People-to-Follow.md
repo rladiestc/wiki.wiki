@@ -30,4 +30,5 @@ For the full list check out [R Ladies TC](https://twitter.com/RLadiesTC)
 * [R Ladies SF](https://twitter.com/RladiesSF) the first chapter of R Ladies with co-founder [Gabriela de Queiroz](https://twitter.com/gdequeiroz)
 * [RCatLadies](https://twitter.com/RCatLadies) because the organizer of RLadiesTC is a crazy cat lady.
 * [Hilary Parker](https://twitter.com/hspter), [Sandy Griffith](https://twitter.com/sgrifter), and [Lynn Cherny](https://twitter.com/arnicas) Our patron saints of #rcatladies
+* [Hilary Mason](https://twitter.com/hmason?lang=en)
 * [Winston Chang](https://twitter.com/winston_chang) a native TCer and wrote the R Graphics Cookbook.
